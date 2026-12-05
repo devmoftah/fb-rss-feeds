@@ -6,15 +6,15 @@
   <icon>https://static.xx.fbcdn.net/rsrc.php/y1/r/ay1hV6OlegS.ico</icon>
   <logo>https://static.xx.fbcdn.net/rsrc.php/y1/r/ay1hV6OlegS.ico</logo>
   <id>http://ws.rofl.lan:8118/rss-bridge/?action=display&amp;bridge=Facebook&amp;u=Laamnetwork&amp;format=Atom</id>
-  <updated>2026-12-04T23:17:47+00:00</updated>
+  <updated>2026-12-05T04:29:22+00:00</updated>
   <author>
     <name>RSS-Bridge</name>
   </author>
   <entry>
-    <title type="html">Bridge returned error 500! (20791)</title>
-    <published>2026-12-04T23:17:47+00:00</published>
-    <updated>2026-12-04T23:17:47+00:00</updated>
-    <id>urn:sha1:5bee819f91fbb46c6007b434d3ea406b6deb025a</id>
+    <title type="html">Bridge returned error 500! (20792)</title>
+    <published>2026-12-05T04:29:22+00:00</published>
+    <updated>2026-12-05T04:29:22+00:00</updated>
+    <id>urn:sha1:200463b7eba2a95242e54617b04e9833763a010c</id>
     <link rel="alternate" type="text/html" href="http://ws.rofl.lan:8118/rss-bridge/?action=display&amp;bridge=Facebook&amp;u=Laamnetwork&amp;format=Atom"/>
     <content type="html">
 &lt;div class="error"&gt;
